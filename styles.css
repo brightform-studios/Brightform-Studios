@@ -503,13 +503,17 @@ a:hover {
     }
 
     .project-showcase {
-        grid-template-columns: 1fr;
-        gap: 22px;
+        gap: 16px;
+        grid-template-columns: minmax(96px, 28%) minmax(0, 1fr);
         padding: 18px;
     }
 
     .project-showcase-art {
-        width: 60%;
+        width: 100%;
+    }
+
+    .project-showcase-copy h3 {
+        font-size: 24px;
     }
 
     .project-card-large .project-art,
@@ -521,5 +525,17 @@ a:hover {
         align-items: start;
         flex-direction: column;
         gap: 14px;
+    }
+}
+
+@media (max-width:420px) {
+    .project-showcase {
+        gap: 22px;
+        grid-template-columns: 1fr;
+    }
+
+    .project-showcase-art {
+        justify-self: center;
+        width: min(60%, 220px);
     }
 }
