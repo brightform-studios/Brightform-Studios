@@ -140,10 +140,6 @@ a:hover {
     margin: 0 0 14px;
 }
 
-.applications-label {
-    margin-top: 38px;
-}
-
 .side-link {
     border-radius: 9px;
     color: #d4d4d8;
@@ -269,6 +265,92 @@ a:hover {
     grid-row: span 2;
 }
 
+.game-carousel {
+    position: relative;
+}
+
+.game-carousel-main {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    width: 100%;
+}
+
+#game-carousel-icon {
+    border-radius: 8px;
+    height: 368px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.game-carousel-main.is-sliding #game-carousel-icon,
+.game-carousel-main.is-sliding .game-carousel-info {
+    opacity: 0;
+    transform: translateX(var(--slide-offset, 18px));
+}
+
+#game-carousel-icon,
+.game-carousel-info {
+    transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.game-carousel-info {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 14px;
+    padding: 0 3px 23px;
+    width: 100%;
+}
+
+.game-carousel-info h4 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 16px;
+    margin: 0;
+}
+
+.game-carousel-genre {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.4;
+    margin: 5px 0 0;
+}
+
+.game-carousel-play {
+    background: var(--accent);
+    border-radius: 6px;
+    color: #1f3427;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 9px 12px;
+}
+
+.game-carousel-arrow {
+    align-items: center;
+    background: transparent;
+    border: 0;
+    color: #ffffff;
+    cursor: pointer;
+    display: flex;
+    font-size: 70px;
+    height: 38px;
+    justify-content: center;
+    padding: 0;
+    position: absolute;
+    top: 165px;
+    width: 38px;
+    z-index: 1;
+}
+
+.game-carousel-prev {
+    left: 1px;
+}
+
+.game-carousel-next {
+    right: 1px;
+}
+
 .project-art {
     align-items: center;
     border: 1px solid rgba(255, 255, 255, .08);
@@ -380,6 +462,17 @@ a:hover {
     margin: 0 0 5px;
 }
 
+.project-title-row {
+    align-items: center;
+    display: flex;
+    gap: 6px;
+    margin-bottom: 5px;
+}
+
+.project-title-row h4 {
+    margin: 0;
+}
+
 .project-meta p {
     color: var(--muted);
     font-size: 12px;
@@ -387,8 +480,9 @@ a:hover {
 }
 
 .arrow {
-    color: var(--accent);
-    font-size: 20px;
+    color: inherit;
+    font-size: 16px;
+    line-height: 1;
 }
 
 .project-showcase {
@@ -595,10 +689,6 @@ a:hover {
         grid-column: 1 / -1;
     }
 
-    .applications-label {
-        margin-top: 18px;
-    }
-
     .sidebar-footer {
         margin-top: 22px;
     }
@@ -632,6 +722,14 @@ a:hover {
     .project-card-large .project-art,
     .project-art {
         height: 230px;
+    }
+
+    #game-carousel-icon {
+        height: 230px;
+    }
+
+    .game-carousel-arrow {
+        top: 96px;
     }
 
     .section-heading {
