@@ -278,10 +278,18 @@ a:hover {
     width: 100%;
 }
 
+.game-carousel-art {
+    max-width: 368px;
+    position: relative;
+    width: 100%;
+}
+
 #game-carousel-icon {
+    aspect-ratio: 1;
     background: #080b0e;
     border-radius: 8px;
-    height: 368px;
+    display: block;
+    height: auto;
     object-fit: cover;
     width: 100%;
 }
@@ -340,7 +348,8 @@ a:hover {
     justify-content: center;
     padding: 0;
     position: absolute;
-    top: 165px;
+    top: 50%;
+    transform: translateY(-50%);
     width: 38px;
     z-index: 1;
 }
@@ -717,6 +726,10 @@ a:hover {
         width: 100%;
     }
 
+    .game-carousel-art {
+        max-width: 280px;
+    }
+
     .project-showcase-copy h3 {
         font-size: 24px;
     }
@@ -724,14 +737,6 @@ a:hover {
     .project-card-large .project-art,
     .project-art {
         height: 230px;
-    }
-
-    #game-carousel-icon {
-        height: 230px;
-    }
-
-    .game-carousel-arrow {
-        top: 96px;
     }
 
     .section-heading {
