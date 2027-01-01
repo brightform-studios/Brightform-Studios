@@ -279,17 +279,15 @@ a:hover {
 }
 
 .game-carousel-art {
-    max-width: 368px;
     position: relative;
     width: 100%;
 }
 
 #game-carousel-icon {
-    aspect-ratio: 1;
-    background: #080b0e;
+    background: rgb(8, 11, 14);
     border-radius: 8px;
     display: block;
-    height: auto;
+    height: 368px;
     object-fit: cover;
     width: 100%;
 }
@@ -724,10 +722,6 @@ a:hover {
 
     .project-showcase-art {
         width: 100%;
-    }
-
-    .game-carousel-art {
-        max-width: 280px;
     }
 
     .project-showcase-copy h3 {
