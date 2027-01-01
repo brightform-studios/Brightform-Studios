@@ -325,7 +325,8 @@ a:hover {
     margin: 5px 0 0;
 }
 
-.game-carousel-play {
+.game-carousel-play,
+.itch-card-visit {
     background: var(--accent);
     border-radius: 6px;
     color: #1f3427;
@@ -348,7 +349,7 @@ a:hover {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    width: 38px;
+    width: 36px;
     z-index: 1;
 }
 
@@ -559,6 +560,7 @@ a:hover {
 
 .contact-page {
     min-height: 690px;
+    padding-top: 58px;
 }
 
 .contact-intro {
@@ -581,9 +583,9 @@ a:hover {
 
 .contact-layout {
     display: grid;
-    gap: 38px;
+    gap: 30px;
     grid-template-columns: minmax(180px, .7fr) minmax(0, 1.3fr);
-    padding-top: 38px;
+    padding-top: 24px;
 }
 
 .contact-details {

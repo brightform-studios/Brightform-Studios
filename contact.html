@@ -1,111 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="0; url=index.html#contact">
+    <script>window.location.replace("index.html#contact");</script>
     <title>Contact - Brightform Studios</title>
-    <meta name="description" content="Contact Brightform Studios about games, bots, apps, websites, and digital projects.">
-    <link rel="icon" type="image/png" href="images/icon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-    <div class="app-shell">
-        <div class="page-layout">
-            <aside class="sidebar">
-                <div class="sidebar-heading">
-                    <div class="studio-icon">✦</div>
-                    <div>
-                        <h1>Brightform</h1>
-                        <p>Studios</p>
-                    </div>
-                </div>
-                <nav class="side-nav" aria-label="Portfolio sections">
-                    <p class="nav-label">OVERVIEW</p>
-                    <a class="side-link" href="index.html#work">Work</a>
-                    <a class="side-link" href="index.html#process">Process</a>
-                    <a class="side-link" href="index.html#about">About</a>
-                    <a class="side-link selected" href="contact.html" aria-current="location">Contact</a>
-                    <p class="nav-label applications-label">APPLICATIONS</p>
-                    <a class="side-link" href="index.html#games">Games</a>
-                    <a class="side-link" href="index.html#bots">Bots</a>
-                    <a class="side-link" href="index.html#find-and-scan">Apps</a>
-                    <a class="side-link" href="index.html#websites">Websites</a>
-                </nav>
-                <div class="sidebar-footer"><span class="status-dot"></span><span>Available for new work</span></div>
-            </aside>
-
-            <main class="content contact-page">
-                <section class="contact-intro">
-                    <p class="eyebrow">CONTACT / START A PROJECT</p>
-                    <h2>Let’s make<br><em>something useful.</em></h2>
-                </section>
-
-                <section class="contact-layout" aria-label="Contact Brightform Studios">
-                    <div class="contact-details">
-                        <p>Tell us what you’re building, improving, or imagining. We’ll help shape the right next step.</p>
-                        <p><strong>Email</strong><br><a href="mailto:nana.autio@gmail.com">nana.autio@gmail.com</a></p>
-                        <p><strong>GitHub</strong><br><a href="https://github.com/brightform-studios" target="_blank" rel="noopener noreferrer">brightform-studios ↗</a></p>
-                        <p><strong>Itch.io</strong><br><a href="https://brightform-studios.itch.io/" target="_blank" rel="noopener noreferrer">brightform-studios ↗</a></p>
-                    </div>
-
-                    <form class="contact-form" id="contact-form">
-                        <div class="form-row">
-                            <div class="form-field">
-                                <label for="name">Name</label>
-                                <input id="name" name="name" type="text" autocomplete="name" required>
-                            </div>
-                            <div class="form-field">
-                                <label for="email">Email</label>
-                                <input id="email" name="email" type="email" autocomplete="email" required>
-                            </div>
-                        </div>
-                        <div class="form-field">
-                            <label for="project-type">Project type</label>
-                            <select id="project-type" name="project-type">
-                                <option>Game</option>
-                                <option>Discord bot</option>
-                                <option>App</option>
-                                <option>Website</option>
-                                <option>Other</option>
-                            </select>
-                        </div>
-                        <div class="form-field">
-                            <label for="message">Project details</label>
-                            <textarea id="message" name="message" required placeholder="A few words about the project, goals, and timeline"></textarea>
-                        </div>
-                        <button class="contact-submit" type="submit">Create email draft <span>↗</span></button>
-                        <p class="form-status" id="form-status" aria-live="polite"></p>
-                    </form>
-                </section>
-            </main>
-        </div>
-    </div>
-    <script>
-        const contactForm = document.querySelector("#contact-form");
-        const formStatus = document.querySelector("#form-status");
-
-        contactForm.addEventListener("submit", event => {
-            event.preventDefault();
-
-            const data = new FormData(contactForm);
-            const name = data.get("name");
-            const email = data.get("email");
-            const projectType = data.get("project-type");
-            const message = data.get("message");
-            const subject = encodeURIComponent(`${projectType} project inquiry`);
-            const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nProject type: ${projectType}\n\n${message}`);
-
-            formStatus.textContent = "Opening your email app...";
-            window.location.href = `mailto:nana.autio@gmail.com?subject=${subject}&body=${body}`;
-        });
-    </script>
+    <p><a href="index.html#contact">Continue to contact</a></p>
 </body>
-
 </html>
